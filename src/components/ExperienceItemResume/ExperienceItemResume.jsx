@@ -6,7 +6,7 @@ export const ExperienceItemResume = ({ data }) => {
 			<div className="item-details">
 				<div className="item-title-group">
 					<span className="item-logo-title">
-						<img src={image} alt={company} className="item-logo" />
+						{image && <img src={image} alt={company} className="item-logo" />}
 						<p>
 							<strong>{company}</strong>
 						</p>
